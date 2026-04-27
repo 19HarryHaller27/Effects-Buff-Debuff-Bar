@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "effectmeter",
+  "name": "Effect Meter",
+  "authors": ["adams"],
+  "description": "Reusable, movable HUD short-time meters per effect type (e.g. bleed, poison), server-authoritative.",
+  "version": "0.1.0",
+  "dependencies": {
+    "game": "1.20.0"
+  }
+}
